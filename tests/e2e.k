@@ -10,5 +10,10 @@ fn main() {
     let bad = agent_mcp::list_tools(2, 5, 0, 3);
     assert(!bad.ok && bad.rc == 1);
     assert(agent_mcp::mcp_diagnostic(bad.rc) == "unsupported MCP protocol version");
+
+    let b2 = agent_mcp::list_tools(1, 5, 0, 0);
+    assert(!b2.ok && b2.rc == 2);
+    assert(agent_mcp::mcp_diagnostic(0) == "ok");
+    assert(agent_mcp::mcp_diagnostic(2) == "invalid cursor or page_size");
     print("E2E OK");
 }
