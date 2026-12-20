@@ -1,0 +1,8 @@
+{
+  "scope": "MCP 工具协议客户端目录分页发现器，校验协议版本与分页游标并按页切片返回工具列表与下一页游标。",
+  "domain": "总工具数、分页游标、每页上限与协议版本共 24 组状态，验证分页边界无越界。",
+  "mutant": [
+    "    if total_tools < 0 || cursor < 0 || cursor > total_tools || page_size < 1 {",
+    "    if total_tools < 0 || cursor < 0 || cursor >= total_tools || page_size < 1 {"
+  ]
+}
