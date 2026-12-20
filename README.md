@@ -1,6 +1,6 @@
 # k-agent-mcp
 
-K1766 · 工具协议客户端 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1766 · 工具协议客户端 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 MCP 工具协议客户端目录分页发现器，校验协议版本与分页游标并按页切片返回工具列表与下一页游标。
 
@@ -11,7 +11,7 @@ MCP 工具协议客户端目录分页发现器，校验协议版本与分页游�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import agent_mcp;`：
 
 ```sh
-k add kense-labs/k-agent-mcp --version "^0.1.0"
+k add kense-labs/k-agent-mcp --version "^0.1.1"
 k lock
 k audit
 ```
