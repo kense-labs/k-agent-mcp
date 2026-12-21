@@ -11,13 +11,13 @@ struct ToolPage {
     has_more:    bool = false,
 }
 
-fn mcp_diagnostic(rc: i64) -> const u8[:] {
+inline fn mcp_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unsupported MCP protocol version"; }
     return "invalid cursor or page_size";
 }
 
-fn list_tools(proto_ver: i64, total_tools: i64, cursor: i64, page_size: i64) -> ToolPage {
+inline fn list_tools(proto_ver: i64, total_tools: i64, cursor: i64, page_size: i64) -> ToolPage {
     if proto_ver != 1 {
         return ToolPage { ok: false, rc: 1, .. };
     }
